@@ -2,7 +2,7 @@
 
 > Ứng dụng web Full-stack quản lý kiến thức, hướng dẫn và cộng đồng game. Đồ án tốt nghiệp ngành Công nghệ thông tin, tháng 11/2026.
 
-**Tác giả:** Lê Quốc Hiếu · **Loại dự án:** Web application / Full-stack
+**Tác giả:** Lê Quốc Hiệu · **Loại dự án:** Web application / Full-stack
 
 ![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) ![Express](https://img.shields.io/badge/Express-5-20232a?logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17+-4169e1?logo=postgresql&logoColor=white)
 
