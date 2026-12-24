@@ -6,6 +6,12 @@
 
 ![React](https://img.shields.io/badge/React-19-149eca?logo=react&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) ![Express](https://img.shields.io/badge/Express-5-20232a?logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17+-4169e1?logo=postgresql&logoColor=white)
 
+## 🎬 Video Demo Dự Án
+
+[▶️ **Xem video demo GameNote (60 giây)**](./GameNote_Review_Le_Quoc_Hieu.mp4)
+
+Video giới thiệu giao diện chạy thực tế: danh mục và tìm kiếm game, bài hướng dẫn, chat tra cứu kiến thức nội bộ, dashboard và quản lý bài viết. Video sử dụng dữ liệu demo và phụ đề tiếng Việt.
+
 ## Giới thiệu
 
 GameNote tập trung thông tin game, bài hướng dẫn, wiki và sự kiện vào một nền tảng có thể tìm kiếm. Hệ thống hỗ trợ cộng đồng đóng góp nội dung và quy trình kiểm duyệt, đồng thời phân tách rõ giao diện, API và cơ sở dữ liệu.
