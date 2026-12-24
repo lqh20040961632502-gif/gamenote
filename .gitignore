@@ -1,0 +1,19 @@
+# Dependencies / builds
+node_modules/
+dist/
+coverage/
+*.log
+# Private local data
+.env
+.env.*
+!.env.example
+demo-accounts.txt
+*.pem
+*.key
+.data/
+artifacts/
+.browser-check/
+gamenote_db.sql
+# Media requires distribution rights review
+gamenote_backend/public/media/*
+!gamenote_backend/public/media/.gitkeep
