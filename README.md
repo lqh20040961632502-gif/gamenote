@@ -43,6 +43,10 @@ flowchart LR
   B -->|OTP| E[SMTP hoặc Resend]
 ~~~
 
+## Tải mã nguồn
+
+[Tải gói mã nguồn GameNote (ZIP)](./gamenote-source-public.zip). Giải nén vào một thư mục mới, sau đó làm theo hướng dẫn cài đặt bên dưới. Bản này giữ mã nguồn frontend, backend, migration và các bài kiểm thử, không gồm dữ liệu tài khoản cũ hoặc media chưa xác minh quyền.
+
 ## Cấu trúc mã nguồn
 
 - gamenote_frontend/ — trang người dùng, quản trị và tiện ích dùng chung.
